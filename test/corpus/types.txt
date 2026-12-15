@@ -36,6 +36,32 @@ type t = A | B(int, string);
               (type_identifier))))))))
 
 ================================================================================
+Variant types with one constructor
+================================================================================
+
+type t = A;
+type shape = Circle(float);
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (type_declaration
+    (type_binding
+      (type_identifier)
+      (variant_type
+        (variant_declaration
+          (constructor)))))
+  (type_declaration
+    (type_binding
+      (type_identifier)
+      (variant_type
+        (variant_declaration
+          (constructor)
+          (variant_parameters
+            (type_constructor_path
+              (type_identifier))))))))
+
+================================================================================
 Record types
 ================================================================================
 
