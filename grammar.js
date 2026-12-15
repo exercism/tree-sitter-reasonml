@@ -137,7 +137,7 @@ module.exports = grammar({
     variant_type: ($) =>
       prec.right(
         choice(
-          seq($.variant_declaration, repeat1(seq('|', $.variant_declaration))),
+          seq($.variant_declaration, repeat(seq('|', $.variant_declaration))),
           repeat1(seq('|', $.variant_declaration)),
         ),
       ),

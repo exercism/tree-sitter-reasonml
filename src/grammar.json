@@ -469,7 +469,7 @@
                 "name": "variant_declaration"
               },
               {
-                "type": "REPEAT1",
+                "type": "REPEAT",
                 "content": {
                   "type": "SEQ",
                   "members": [
